@@ -1,0 +1,15 @@
+/* Poore page ka reset - Taaki full screen dikhe */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f2f5; /* Light Gray Background - Professional looks */
+}
+
+button {
+  transition: all 0.3s ease; /* Smooth animation for buttons */
+}
+
+button:hover {
+  transform: scale(1.05); /* Mouse le jane par button thoda bada hoga */
+}
